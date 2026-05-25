@@ -8,4 +8,7 @@ add_executable(firstProject main.cpp
         firstTask/user_info.cpp
         secondTask/add_numbers.cpp
         thirdTask/average_arr.cpp
+        firstTask/user_info.h
+        secondTask/add_numbers.h
+        thirdTask/average_arr.h
 )

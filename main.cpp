@@ -1,10 +1,9 @@
-
-void user_info();
-void add_numbers();
-void average_arr();
+#include "firstTask/user_info.h"
+#include "secondTask/add_numbers.h"
+#include "thirdTask/average_arr.h"
 
 int main() {
-    // user_info();
-    // add_numbers();
-    // average_arr();
+    // user_info("Artem", 14);
+    // add_numbers(2, 2);
+    // average_arr({3.14, 12.4, 19.2});
 }
