@@ -2,13 +2,13 @@
 #include <numeric>
 #include <vector>
 
-// std::vector<double> numbers = {3.14, 12.4, 19.2};
-double sum_of_floats_number;
-double average_num;
+
+double average_arr_algo(std::vector<double> numbers) {
+    double sum = accumulate(numbers.begin(), numbers.end(), 0.0);
+
+    return sum / numbers.size();
+}
 
 void average_arr(std::vector<double> numbers) {
-    sum_of_floats_number = accumulate(numbers.begin(), numbers.end(), 0.0);
-    average_num = sum_of_floats_number / numbers.size();
-
-    std::cout << "Average: " << average_num << std::endl;
+    std::cout << "Average: " << average_arr_algo(numbers) << std::endl;
 }
