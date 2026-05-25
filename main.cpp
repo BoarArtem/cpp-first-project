@@ -6,4 +6,5 @@ int main() {
     // user_info("Artem", 14);
     // add_numbers(2, 2);
     // average_arr({3.14, 12.4, 19.2});
+    return 0;
 }
