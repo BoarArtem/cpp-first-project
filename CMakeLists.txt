@@ -11,4 +11,6 @@ add_executable(firstProject main.cpp
         firstTask/user_info.h
         secondTask/add_numbers.h
         thirdTask/average_arr.h
+        fourthTask/converter.cpp
+        fourthTask/converter.h
 )
